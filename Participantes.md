@@ -2,4 +2,5 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 
 - Victor Olaya (volayaf@gmail.com)
 - [Jorge Sanz](https://github.com/jsanz/)
+- [F. Javier Díez](https://github.com/diezrabanos) (diezrabanos@hotmail.com)
 
