@@ -12,3 +12,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 - Gonzalo Moreno Vergara (gmvergara@fomento.es)
 - Valeriano Martín Carrascal (vmartin@fomento.es)
 - María González Dueñas (gonzalezduenas.m@gmail.com)
+- Miguel Ángel Manso (m.manso@upm.es)
