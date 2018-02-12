@@ -13,4 +13,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 - Valeriano Martín Carrascal (vmartin@fomento.es)
 - María González Dueñas (gonzalezduenas.m@gmail.com)
 - Miguel Ángel Manso (m.manso@upm.es)
-. Santiago Higuera de Frutos shiguera@mercatorlab.com 
+- Santiago Higuera de Frutos shiguera@mercatorlab.com 
