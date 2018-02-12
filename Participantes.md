@@ -14,3 +14,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 - María González Dueñas (gonzalezduenas.m@gmail.com)
 - Miguel Ángel Manso (m.manso@upm.es)
 - Santiago Higuera de Frutos shiguera@mercatorlab.com 
+- [Adrián Blanco](https://github.com/adrianblanco) (abrddj@gmail.com)
