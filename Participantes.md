@@ -26,3 +26,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Erika Gomes Gonçalves](https://github.com/erikapat) (erikapat@gmail.com)
 1. [Xavier Barnada](https://github.com/Xevib) (xbarnada@gisce.net)
 1. [Adrià Nicolau](https://github.com/AdriNicolau) (anicolau@gisce.net)
+1. [Xosé M. Vilán](https://github.com/xvilan) (xmvilanf@gmail.com)
