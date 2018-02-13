@@ -29,3 +29,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Xosé M. Vilán](https://github.com/xvilan) (xmvilanf@gmail.com)
 1. Rafa Sierra Requena (rasiere@gmail.com)
 1. Esteban Escolano Molin (esteban.emolin@gmail.com)
+Cynthia Fernández Díaz (cynsf@yahoo.com)
