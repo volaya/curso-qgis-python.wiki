@@ -27,3 +27,5 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Xavier Barnada](https://github.com/Xevib) (xbarnada@gisce.net)
 1. [Adrià Nicolau](https://github.com/AdriNicolau) (anicolau@gisce.net)
 1. [Xosé M. Vilán](https://github.com/xvilan) (xmvilanf@gmail.com)
+1. Rafa Sierra Requena (rasiere@gmail.com)
+1. Esteban Escolano Molin (esteban.emolin@gmail.com)
