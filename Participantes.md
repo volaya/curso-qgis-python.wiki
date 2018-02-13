@@ -21,4 +21,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Antoni Riba (antoniriba@gmail.com)
 1. Josep Sitjar (josepsitjar@gmail.com)
 1. Jesús García Villar (jesusgarcia@servigis.com)
-1. Andres Herrera (https://github.com/AndresHerrera) (fabio.herrera@correounivalle.edu.co)
+1. [Andres Herrera](https://github.com/AndresHerrera) (fabio.herrera@correounivalle.edu.co)
