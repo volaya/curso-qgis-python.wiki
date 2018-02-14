@@ -30,3 +30,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Rafa Sierra Requena (rasiere@gmail.com)
 1. Esteban Escolano Molin (esteban.emolin@gmail.com)
 1. Cynthia Fernández Díaz (cynsf@yahoo.com)
+1. [Gerald Kogler](https://github.com/geraldo) (gerald@zzzinc.net)
