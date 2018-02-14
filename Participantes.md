@@ -32,3 +32,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Cynthia Fernández Díaz (cynsf@yahoo.com)
 1. [Gerald Kogler](https://github.com/geraldo) (gerald@zzzinc.net)
 1. [Carlos Lopez Quintanilla](https://github.com/carlospsig) (carlos.lopez@psig.es)
+1. [Nelson Silva](https://github.com/geomondego) (nelson.jgs@gmail.com)
