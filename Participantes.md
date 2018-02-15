@@ -33,3 +33,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Gerald Kogler](https://github.com/geraldo) (gerald@zzzinc.net)
 1. [Carlos Lopez Quintanilla](https://github.com/carlospsig) (carlos.lopez@psig.es)
 1. [Nelson Silva](https://github.com/geomondego) (nelson.jgs@gmail.com)
+1. [Jose Luis Lorenzo Riera](https://github.com/jlorenzoriera) (jlorenzoriera@telefonica.net)
