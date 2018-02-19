@@ -34,3 +34,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Carlos Lopez Quintanilla](https://github.com/carlospsig) (carlos.lopez@psig.es)
 1. [Nelson Silva](https://github.com/geomondego) (nelson.jgs@gmail.com)
 1. [Jose Luis Lorenzo Riera](https://github.com/jlorenzoriera) (jlorenzoriera@telefonica.net)
+1. [Juan Carlos Giménez Fernández] (https://github.com/jcgimfer) (jcfernan@unex.es)
