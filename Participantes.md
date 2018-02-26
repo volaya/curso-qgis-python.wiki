@@ -36,3 +36,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Jose Luis Lorenzo Riera](https://github.com/jlorenzoriera) (jlorenzoriera@telefonica.net)
 1. [Juan Carlos Giménez Fernández](https://github.com/jcgimfer) (jcfernan@unex.es)
 1. [David Mateos](https://github.com/damateos)
+1. Alicia Arilla (alicia_arilla@yahoo.es)
