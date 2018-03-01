@@ -38,5 +38,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [David Mateos](https://github.com/damateos) (porquewhich@yahoo.es)
 1. Alicia Arilla (alicia_arilla@yahoo.es)
 1. Iñigo Escamochero (iescamochero@agresta.org)
-1. Natalia Bernal (nbernal@agresta.org)
 1. [Alberto Lázaro](https://github.com/alazarlo) (alazarolop@gmail.com)
