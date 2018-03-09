@@ -40,3 +40,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Iñigo Escamochero (iescamochero@agresta.org)
 1. [Alberto Lázaro](https://github.com/alazarlo) (alazarolop@gmail.com)
 1. [Joan Cano Aladid](https://joancano.github.io/joancano.io/) (joancano20@gmail.com)
+1. Nuria Estables (nuria.estables@gmail.com)
