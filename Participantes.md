@@ -42,3 +42,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Joan Cano Aladid](https://joancano.github.io/joancano.io/) (joancano20@gmail.com)
 1. Nuria Estables (nuria.estables@gmail.com)
 1. [Javier Díez Pérez](https://github.com/jdiez) (jdiezperezj@gmail.com)
+1. [Xavier Torelló](https://github.com/XaviTorello) (xtorello@gisce.net)
