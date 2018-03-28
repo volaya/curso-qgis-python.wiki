@@ -43,4 +43,5 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Nuria Estables (nuria.estables@gmail.com)
 1. [Javier Díez Pérez](https://github.com/jdiez) (jdiezperezj@gmail.com)
 1. [Xavier Torelló](https://github.com/XaviTorello) (xtorello@gisce.net)
-1. Sonia Illanas (https://github.com/robinilla; sonia.illanasc@me.com)
+1. [Sonia Illanas](https://github.com/robinilla) (sonia.illanasc@me.com)
+1. [Álvaro Arredondo](https://github.com/arredond) (alvaroarredondoparra@gmail.com)
