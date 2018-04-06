@@ -46,3 +46,5 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Carlos Ciudad Trilla (carlos.ciudad@upm.es)
 1. [Sonia Illanas](https://github.com/robinilla) (sonia.illanasc@me.com)
 1. [Álvaro Arredondo](https://github.com/arredond) (alvaroarredondoparra@gmail.com)
+1. Ester López
+1. Marc Ronquillo
