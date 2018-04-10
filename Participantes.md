@@ -49,3 +49,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Ester López
 1. Marc Ronquillo
 1. [Eduard Carreras](https://github.com/ecarreras) (ecarreras@gisce.net)
+1. [Keila González Gomez](https://github.com/keilagg) (keila.gonzalez.gomez@upm.es)
