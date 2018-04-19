@@ -1,6 +1,5 @@
 Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 
-1. Victor Olaya (volayaf@gmail.com)
 1. [Jorge Sanz](https://github.com/jsanz/)
 1. [F. Javier Díez](https://github.com/diezrabanos) (diezrabanos@hotmail.com)
 1. [Miguel Sevilla-Callejo](https://github.com/msevilla00) (msevilla00@gmail.com)
@@ -12,7 +11,6 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Gonzalo Moreno Vergara (gmvergara@fomento.es)
 1. Valeriano Martín Carrascal (vmartin@fomento.es)
 1. María González Dueñas (gonzalezduenas.m@gmail.com)
-1. Miguel Ángel Manso (m.manso@upm.es)
 1. Santiago Higuera de Frutos shiguera@mercatorlab.com 
 1. [Adrián Blanco](https://github.com/adrianblanco) (abrddj@gmail.com)
 1. [Graeme Herbert](https://github.com/graemeherbert) (graeme.redbaobab@gmail.com)
