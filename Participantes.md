@@ -2,7 +2,6 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 
 1. [Jorge Sanz](https://github.com/jsanz/)
 1. [Miguel Sevilla-Callejo](https://github.com/msevilla00) (msevilla00@gmail.com)
-1. [Luigi Pirelli](https://github.com/luipir) (luipir@gmail.com)
 1. [Fran Raga](https://github.com/All4Gis) (franka1986@gmail.com)
 1. Jacinto José Fernández Carmona (jacinto.fernandez@cnig.es)
 1. Carlos González González (cgonzalezg@fomento.es)
