@@ -1,7 +1,6 @@
 Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 
 1. [Jorge Sanz](https://github.com/jsanz/)
-1. [F. Javier Díez](https://github.com/diezrabanos) (diezrabanos@hotmail.com)
 1. [Miguel Sevilla-Callejo](https://github.com/msevilla00) (msevilla00@gmail.com)
 1. [Luigi Pirelli](https://github.com/luipir) (luipir@gmail.com)
 1. [Fran Raga](https://github.com/All4Gis) (franka1986@gmail.com)
@@ -9,7 +8,6 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Carlos González González (cgonzalezg@fomento.es)
 1. Francisco Mariño Ruiz (fmarino@fomento.es)
 1. Gonzalo Moreno Vergara (gmvergara@fomento.es)
-1. Valeriano Martín Carrascal (vmartin@fomento.es)
 1. María González Dueñas (gonzalezduenas.m@gmail.com)
 1. Santiago Higuera de Frutos shiguera@mercatorlab.com 
 1. [Adrián Blanco](https://github.com/adrianblanco) (abrddj@gmail.com)
@@ -20,7 +18,6 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Josep Sitjar (josepsitjar@gmail.com)
 1. Jesús García Villar (jesusgarcia@servigis.com)
 1. Javier Raimundo (araimundov@gmail.com)
-1. Urko Elosegi (umapak@gmail.com)
 1. [Erika Gomes Gonçalves](https://github.com/erikapat) (erikapat@gmail.com)
 1. [Xavier Barnada](https://github.com/Xevib) (xbarnada@gisce.net)
 1. [Adrià Nicolau](https://github.com/AdriNicolau) (anicolau@gisce.net)
