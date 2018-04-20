@@ -45,3 +45,5 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Keila González Gomez](https://github.com/keilagg) (keila.gonzalez.gomez@upm.es)
 1. Jesús Ortuño (gsux.es@gmail.com)
 1. Caridad Serrano (cso.cartografia@gmail.com) 
+1. [Alfonso Vivancos](https://alfonso.vivancos.eu) (alfonso@vivancos.eu)
+1. [Antonio Manzanares](https://github.com/xipone) (iberotelco@gmail.com)
