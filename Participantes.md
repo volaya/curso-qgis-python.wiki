@@ -22,7 +22,6 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Adrià Nicolau](https://github.com/AdriNicolau) (anicolau@gisce.net)
 1. [Xosé M. Vilán](https://github.com/xvilan) (xmvilanf@gmail.com)
 1. Rafa Sierra Requena (rasiere@gmail.com)
-1. Esteban Escolano Molin (esteban.emolin@gmail.com)
 1. Cynthia Fernández Díaz (cynsf@yahoo.com)
 1. [Gerald Kogler](https://github.com/geraldo) (gerald@zzzinc.net)
 1. [Carlos Lopez Quintanilla](https://github.com/carlospsig) (carlos.lopez@psig.es)
@@ -45,3 +44,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Eduard Carreras](https://github.com/ecarreras) (ecarreras@gisce.net)
 1. [Keila González Gomez](https://github.com/keilagg) (keila.gonzalez.gomez@upm.es)
 1. Jesús Ortuño (gsux.es@gmail.com)
+1. Caridad Serrano (cso.cartografia@gmail.com) 
