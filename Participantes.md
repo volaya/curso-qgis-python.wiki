@@ -7,12 +7,10 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Carlos González González (cgonzalezg@fomento.es)
 1. Francisco Mariño Ruiz (fmarino@fomento.es)
 1. Gonzalo Moreno Vergara (gmvergara@fomento.es)
-1. María González Dueñas (gonzalezduenas.m@gmail.com)
 1. Santiago Higuera de Frutos shiguera@mercatorlab.com 
 1. [Adrián Blanco](https://github.com/adrianblanco) (abrddj@gmail.com)
 1. [Graeme Herbert](https://github.com/graemeherbert) (graeme.redbaobab@gmail.com)
 1. Antonio Bolinches (a_bolinches@yahoo.es)
-1. Gabriel Mezger (gabriel.mlorenzo@gmail.com)
 1. Antoni Riba (antoniriba@gmail.com)
 1. Josep Sitjar (josepsitjar@gmail.com)
 1. Jesús García Villar (jesusgarcia@servigis.com)
