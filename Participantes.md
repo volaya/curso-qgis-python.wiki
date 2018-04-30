@@ -8,7 +8,6 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Francisco Mariño Ruiz (fmarino@fomento.es)
 1. Gonzalo Moreno Vergara (gmvergara@fomento.es)
 1. Santiago Higuera de Frutos shiguera@mercatorlab.com 
-1. [Adrián Blanco](https://github.com/adrianblanco) (abrddj@gmail.com)
 1. [Graeme Herbert](https://github.com/graemeherbert) (graeme.redbaobab@gmail.com)
 1. Antonio Bolinches (a_bolinches@yahoo.es)
 1. Antoni Riba (antoniriba@gmail.com)
