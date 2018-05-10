@@ -45,3 +45,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Alfonso Vivancos](https://alfonso.vivancos.eu) (alfonso@vivancos.eu)
 1. [Antonio Manzanares](https://github.com/xipone) (iberotelco@gmail.com)
 1. [Francisco P. Sampayo](https://github.com/fpsampayo) (fpsampayo@gmail.com)
+1. [Manuel Retamozo](https://github.com/manureta) (manuel@retamozo.com.ar)
