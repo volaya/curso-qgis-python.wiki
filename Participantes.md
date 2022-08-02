@@ -49,5 +49,7 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Adrian Quevedo](https://github.com/a2q) (adrianquevedo@yahoo.com)
 1. [Luis Torres] (luistorresadv@gmail.com)
 1. [Patricio Yumbillo] (pyumbillo75@gmail.com)
+1. [Oscar Serna] (racso339@gmail.com)
+
 Francisco Contreras
 (franciscocontreras93@gmail.com)
