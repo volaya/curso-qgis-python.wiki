@@ -52,3 +52,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Oscar Serna (racso339@gmail.com)
 1. Francisco Contreras (franciscocontreras93@gmail.com)
 1. [Jesus de la Hoz Gonzalez](https://github.com/JesusdelaHoz) (jesusdelahozforestal@gmail.com)
+1. Juan pablo avila  [pabloavila.ute@gmail.com]
