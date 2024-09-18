@@ -54,3 +54,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. [Jesus de la Hoz Gonzalez](https://github.com/JesusdelaHoz) (jesusdelahozforestal@gmail.com)
 1. Juan pablo avila  [pabloavila.ute@gmail.com]
 1. Marcel Plana [marcelps@sasemar.es]
+1. [Alejandro Santillán Barba] (borreasb@gmail.com) (https://github.com/AleSanBar)
