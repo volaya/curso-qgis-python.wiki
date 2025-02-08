@@ -55,3 +55,4 @@ Añade tu nombre y correo electrónico en esta lista para inscribirte al curso.
 1. Juan pablo avila  [pabloavila.ute@gmail.com]
 1. Marcel Plana [marcelps@sasemar.es]
 1. [Alejandro Santillán Barba] (borreasb@gmail.com) (https://github.com/AleSanBar)
+1. [Emanuel Morales Gómez] (moralesgomez.emanuel@gmail.com)
